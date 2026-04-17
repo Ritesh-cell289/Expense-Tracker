@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1776316328,
+        "date": "2026-04-16",
+        "category": "Travel",
+        "amount": 500,
+        "description": "bus fare from thane to bandra"
+    },
+    {
+        "id": 1776399749,
+        "date": "2026-04-17",
+        "category": "Bills",
+        "amount": 258,
+        "description": ""
+    },
+    {
+        "id": 1776399765,
+        "date": "2026-04-17",
+        "category": "Shopping",
+        "amount": 999,
+        "description": ""
+    },
+    {
+        "id": 1776399780,
+        "date": "2026-04-17",
+        "category": "Food",
+        "amount": 550,
+        "description": ""
+    }
+]
